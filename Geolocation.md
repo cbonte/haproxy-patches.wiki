@@ -9,6 +9,8 @@ The disadvantages of this solution are mainly :
 
 Using this patch allows to have a fair performance throughput for each country (continent, datacenter, ...).
 
+**Note :** Performance Comparison will come soon.
+
 # New keywords
 
 * **geolocate** \<src|hdr_ip(\<header\>,\<occ\>)\> \<dictionary filename\>
