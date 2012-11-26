@@ -43,7 +43,7 @@ https://github.com/cbonte/haproxy-patches/tree/master/geolocation
 
 # Usage examples
     geolocate hdr_ip(X-Forwarded-For,-1) geolocation.txt
-    redirect location http://{$geoloc}.website.com/ if { geoloc fr us }
+    redirect location http://${geoloc}.website.com/ if { geoloc fr us }
     redirect prefix /spaceman if { geoloc mercury venus mars jupiter saturn uranus neptune pluto }
     redirect prefix /${geoloc} if { geoloc * }
 
