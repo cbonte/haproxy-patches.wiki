@@ -41,3 +41,9 @@ Using this patch allows to have a fair performance throughput for each country (
     geolocate hdr_ip(X-Forwarded-For,-1) geolocation.txt
     redirect location http://{$geoloc}.website.com/ if { geoloc fr us }
     redirect prefix /${geoloc} if { geoloc * }
+
+# Quick comparison without any details
+
+A complete benchmark will come later.
+
+![Performance comparison](https://raw.github.com/cbonte/haproxy-patches/master/geolocation/test/benchmark.png)
