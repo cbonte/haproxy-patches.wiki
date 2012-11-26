@@ -11,6 +11,10 @@ Using this patch allows to have a fair performance throughput for each country (
 
 **Note :** Performance Comparison will come soon.
 
+# Sources
+
+https://github.com/cbonte/haproxy-patches/tree/master/geolocation
+
 # New keywords
 
 * **geolocate** \<src|hdr_ip(\<header\>,\<occ\>)\> \<dictionary filename\>
