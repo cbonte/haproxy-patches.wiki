@@ -40,6 +40,7 @@ Using this patch allows to have a fair performance throughput for each country (
 # Usage examples
     geolocate hdr_ip(X-Forwarded-For,-1) geolocation.txt
     redirect location http://{$geoloc}.website.com/ if { geoloc fr us }
+    redirect prefix /spaceman if { geoloc mercury venus mars jupiter saturn uranus neptune pluto }
     redirect prefix /${geoloc} if { geoloc * }
 
 # Quick comparison without any details
