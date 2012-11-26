@@ -1,0 +1,32 @@
+Geolocation patch provides an easy and performant way to configure geolocation in HAProxy.
+
+# New keywords
+
+* **geolocate** \<src|hdr_ip(\<header\>,\<occ\>)\> \<dictionary filename\>
+
+  Where :
+  * **src** defines geolocation based on the client IP.
+  * **hdr_ip** defines geolocation based on a request header identified by **\<header\>**.
+    **\<occ\>** is the occurrence number of a value to be used in a multi-value header.
+    Positive values indicate a position from the first occurrence, 1 being the first one. Negative values indicate positions relative to the last one, -1 being the last one. This is helpful for situations where an X-Forwarded-For header is set at the entry point of an infrastructure and must be used several proxy layers away. When this value is not specified, -1 is assumed. Passing a zero here disables the feature.
+  * **\<dictionary filename\>** points to a file containing key/value lines.
+      The file syntax is:
+
+            <IP address or network in CIDR form> <value> 
+
+      Empty lines as well as lines beginning with a sharp ('#') will be ignored. All leading spaces and tabs will be stripped. 
+
+# New acls
+
+* **geoloc** \<values\>
+ 
+  Where \<values\> is one of the value found in the file, or "*" to match any of them.
+
+# New behaviours
+
+* **redirect** keyword now allows to substitute the token **${geoloc}** with the value that matched the geolocation, or by an empty string if none matched.
+
+# Usage examples
+    geolocate hdr_ip(X-Forwarded-For,-1) geolocation.txt
+    redirect location http://{$geoloc}.website.com/ if { geoloc fr us }
+    redirect prefix /${geoloc} if { geoloc * }
