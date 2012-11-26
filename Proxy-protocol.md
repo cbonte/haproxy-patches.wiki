@@ -1,0 +1,1 @@
+Proxy Protocol patch is a backport of the "[accept-proxy](http://cbonte.github.com/haproxy-dconv/configuration-1.5.html#accept-proxy)" keyword introduced in HAProxy 1.5, so there is no need to document it more here ;-)
