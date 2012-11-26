@@ -1,0 +1,5 @@
+Welcome to the haproxy-patches wiki!
+
+|_. Patch            |_. HAProxy 1.4 |_. HAProxy 1.5  |
+| [[Geolocation]]    | 1.4.22        | 1.5-dev13      |
+| [[Proxy Protocol]] | 1.4.22        | _not required_ |
