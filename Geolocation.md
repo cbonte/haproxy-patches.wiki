@@ -3,7 +3,7 @@ Geolocation patch provides an easy and performant way to configure geolocation i
 This is an enhancement to the solution described on the Exceliance Blog :
 http://blog.exceliance.fr/2012/07/02/use-geoip-database-within-haproxy/
 
-One of the advangtages of this previous solution is that it doesn't require any modification in the HAProxy core. But some of its disadvantages are :
+One of the advantages of this previous solution is that it doesn't require any modification in the HAProxy core. But some of its disadvantages are :
 * performance degradation if an IP needs to traverse a lot of rules.
 * maintainability nightmare for the operators : lots of ACLs, redirects, files...depending on the GeoIP database, time to time we can have more or less files generated (all IPs moving from a country to another, ...).
 
