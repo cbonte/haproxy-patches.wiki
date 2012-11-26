@@ -1,5 +1,14 @@
 Geolocation patch provides an easy and performant way to configure geolocation in HAProxy.
 
+This is an enhancement to the solution described on the Exceliance Blog :
+http://blog.exceliance.fr/2012/07/02/use-geoip-database-within-haproxy/
+
+The disadvantages of this solution are mainly :
+* performance degradation if an IP needs to traverse a lot of rules.
+* maintainability nightmare for the operators : lots of ACLs, redirects, files...depending on the GeoIP database, time to time we can have more or less files generated (all IPs moving from a country to another, ...).
+
+Using this patch allows to have a fair performance throughput for each country (continent, datacenter, ...).
+
 # New keywords
 
 * **geolocate** \<src|hdr_ip(\<header\>,\<occ\>)\> \<dictionary filename\>
