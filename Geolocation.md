@@ -41,6 +41,13 @@ https://github.com/cbonte/haproxy-patches/tree/master/geolocation
 
 * **redirect** keyword now allows to substitute the token **${geoloc}** with the value that matched the geolocation, or by an empty string if none matched.
 
+# Command line tools
+
+## haproxy-geoip
+Source : https://raw.github.com/cbonte/haproxy-patches/master/geolocation/tools/haproxy-geoip
+
+Documentation coming later.
+
 # Usage examples
     geolocate hdr_ip(X-Forwarded-For,-1) geolocation.txt
     redirect location http://${geoloc}.website.com/ if { geoloc fr us }
