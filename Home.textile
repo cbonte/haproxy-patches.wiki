@@ -7,6 +7,7 @@ h1. List of maintained patches
 h1. Changelog
 
 h2. v1.1 (not yet released)
+
 h3. Geolocation
 * Add if/unless condition on the keyword "geolocate"
 
