@@ -17,7 +17,7 @@ https://github.com/cbonte/haproxy-patches/tree/master/geolocation
 
 # New keywords
 
-* **geolocate** \<src|hdr_ip(\<header\>,\<occ\>)\> \<dictionary filename\>
+* **geolocate** \<src|hdr_ip(\<header\>,\<occ\>)\> \<dictionary filename\> [{if | unless} <cond>]
 
   Where :
   * **src** defines geolocation based on the client IP.
