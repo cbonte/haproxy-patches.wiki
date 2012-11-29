@@ -6,10 +6,10 @@ h1. List of maintained patches
 
 h1. Changelog
 
-h2. v1.1
+h2. "v1.1":https://github.com/cbonte/haproxy-patches/tree/v1.1
 
 h3. Geolocation
 * Add if/unless condition on the keyword "geolocate"
 
-h2. v1.0
+h2. "v1.0":https://github.com/cbonte/haproxy-patches/tree/v1.0
 * Initial stable release
