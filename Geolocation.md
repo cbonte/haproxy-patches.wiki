@@ -54,6 +54,14 @@ Documentation coming later.
     redirect prefix /spaceman if { geoloc mercury venus mars jupiter saturn uranus neptune pluto }
     redirect prefix /${geoloc} if { geoloc * }
 
+    frontend myfrontend :80
+        geolocate src country.db
+	default_backend mybackend
+        
+    backend mybackend
+        geolocate src continent.db if !{ geoloc * } # Only applies geolocation if the frontend didn't succeed
+        redirect location /${geoloc} if { geoloc * }
+
 # Quick comparison without any details
 
 A complete benchmark will come later.
