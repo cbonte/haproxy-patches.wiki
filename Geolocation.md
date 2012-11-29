@@ -59,7 +59,6 @@ Documentation coming later.
     frontend myfrontend :80
         geolocate src country.db
         default_backend mybackend
-        redirect location /${geoloc} if { geoloc * }
 
     backend mybackend
         geolocate src continent.db if !{ geoloc * } # Geolocate only if the frontend didn't succeed
