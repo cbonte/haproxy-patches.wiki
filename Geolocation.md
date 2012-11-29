@@ -49,7 +49,7 @@ Source : https://raw.github.com/cbonte/haproxy-patches/master/geolocation/tools/
 Documentation coming later.
 
 # Usage examples
-## Example 1
+## Example 1 : some general rules
     geolocate hdr_ip(X-Forwarded-For,-1) geolocation.txt
     redirect location http://${geoloc}.website.com/ if { geoloc fr us }
     redirect prefix /spaceman if { geoloc mercury venus mars jupiter saturn uranus neptune pluto }
@@ -59,6 +59,7 @@ Documentation coming later.
     frontend myfrontend :80
         geolocate src country.db
         default_backend mybackend
+        redirect location /${geoloc} if { geoloc * }
 
     backend mybackend
         geolocate src continent.db if !{ geoloc * } # Geolocate only if the frontend didn't succeed
