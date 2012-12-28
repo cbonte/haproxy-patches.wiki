@@ -6,7 +6,7 @@ h1. List of maintained patches
 
 h1. Changelog
 
-h2. "v1.1.1 (not released)":https://github.com/cbonte/haproxy-patches/tree/v1.1.1
+h2. "v1.1.1 - not yet released":https://github.com/cbonte/haproxy-patches/tree/v1.1.1
 
 h3. Compatibility
 * Updade the geolocation patch to be compatible with haproxy-1.5-dev17
