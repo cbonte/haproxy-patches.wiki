@@ -1,17 +1,20 @@
 h1. List of maintained patches
 
 |_. Patch            |_. HAProxy 1.4 |_. HAProxy 1.5  |
-| [[Geolocation]]    | 1.4.23        | 1.5-dev17      |
+| [[Geolocation]]    | 1.4.23        | 1.5-dev18      |
 | [[Proxy Protocol]] | 1.4.23        | _not required_ |
 
 h1. Changelog
 
-h2. "v1.1.2":https://github.com/cbonte/haproxy-patches/tree/master
+h2. "v1.2":https://github.com/cbonte/haproxy-patches/tree/v1.2
 
-_not yet released_
+h3. Geolocation
+* 1.4 patch: realign to HAProxy v1.4.23
+* 1.5 patch: fix a missing context initialization which introduces issues when geolocation is based on hdr_ip (not reproducible with the patch for haproxy v1.5-dev17)
+* 1.5 patch: realign to HAProxy v1.5-dev18
 
-* Realign 1.4 patches to HAProxy v1.4.23
-* *Note :* Geolocation patch for HAProxy 1.5-dev18 has some issues I must fix before releasing it.
+h4. Proxy Protocol
+* realign to HAProxy v1.4.23
 
 h2. "v1.1.1":https://github.com/cbonte/haproxy-patches/tree/v1.1.1
 
