@@ -11,6 +11,10 @@ Using this patch allows to have a fair performance throughput for each country (
 
 **Note :** Performance Comparison will come soon.
 
+# Security
+
+**Caution !** Users of this patch are asked to update to at least haproxy 1.4.24 or haproxy 1.5-dev19, as it is vulnerable to [CVE-2013-2175](http://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2013-2175) (see the [announcement](http://www.mail-archive.com/haproxy@formilux.org/msg10241.html) for more details).
+
 # Sources
 
 https://github.com/cbonte/haproxy-patches/tree/master/geolocation
