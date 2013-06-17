@@ -6,6 +6,11 @@ h1. List of maintained patches
 
 h1. Changelog
 
+h2. "v1.2.2":https://github.com/cbonte/haproxy-patches/tree/v1.2.2
+
+h3. Geolocation
+* 1.5 patch: Fix regression with HAProxy v1.5-dev19, which prevented to initialize the geolocation feature, due to internal changes in haproxy.
+
 h2. "v1.2.1":https://github.com/cbonte/haproxy-patches/tree/v1.2.1
 
 h3. Geolocation
