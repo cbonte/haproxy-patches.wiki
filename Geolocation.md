@@ -70,6 +70,6 @@ Documentation coming later.
 
 # Quick comparison without any details
 
-A complete benchmark will come later.
+A complete benchmark will come later (see the [configuration file sources](https://raw.github.com/cbonte/haproxy-patches/master/geolocation/test/benchmark.cfg) used for this benchmark).
 
 ![Performance comparison](https://raw.github.com/cbonte/haproxy-patches/master/geolocation/test/benchmark.png)
