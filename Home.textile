@@ -1,7 +1,7 @@
 h1. List of maintained patches
 
 |_. Patch            |_. HAProxy 1.4 |_. HAProxy 1.5  |
-| [[Geolocation]]    | 1.4.24        | 1.5-dev19      |
+| [[Geolocation]]    | 1.4.24        | _not required anymore, replaced by the native generic "map":http://cbonte.github.io/haproxy-dconv/configuration-1.5.html#map keyword_      |
 | [[Proxy Protocol]] | 1.4.24        | _not required_ |
 
 h1. Changelog
